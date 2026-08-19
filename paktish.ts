@@ -6,8 +6,17 @@
 
 // console.log(add(2, 5)); // Output: 7
 
-const foodName: string[] = ["apple", "baanna", "mango", "komola"];
+// const foodName: string[] = ["apple", "baanna", "mango", "komola"];
 
-foodName.push("sobji");
+// foodName.push("sobji");
 
-console.log(foodName); // Output: ["apple", "baanna", "mango", "komola", "orange"]
+// console.log(foodName); // Output: ["apple", "baanna", "mango", "komola", "orange"]
+
+const student = {
+  name: "Md Asadullah",
+  role: 12,
+  dep: "computer",
+  sem: 7,
+};
+
+console.log(student.name);
